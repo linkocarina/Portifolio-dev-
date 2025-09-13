@@ -46,3 +46,7 @@
 
 
 }
+
+body{
+    background-color: var(--gray-500);
+}

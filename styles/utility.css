@@ -1,0 +1,42 @@
+.sub-tl{
+    color: var(--gray-200);
+    font: var(--sub-tl);
+}
+
+.tl-lg{
+    color: var(--gray-100);
+    font: var(--tl-lg);
+}
+
+.tl-sm{
+    color: var(--gray-100);
+    font: var(--tl-sm);
+}
+
+.tx-sm{
+    color: var(--gray-300);
+    font: var(--tx-sm);
+}
+
+.tx-a{
+    font: var(--tx-md);
+    color: var(--gray-200);
+    text-decoration: none; 
+}
+
+.grid{
+    display: grid;
+}
+
+.grid-flow-col{
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-flow-row{
+    grid-template-rows: 1fr;
+}
+
+.gap-24{
+    gap: 24px;
+}
+

@@ -1,0 +1,31 @@
+#secondary{
+    background-color: var(--gray-600);
+    padding: 88px 120px 120px 120px;
+
+    header{
+        text-align: center;
+
+        h1{
+            padding-top: 88px;
+            padding-bottom: 8px;
+        }
+
+        h2{
+            padding-bottom: 56px;
+        }
+    }
+
+}
+
+article{
+    height: 155px;
+    width: 888px;
+    justify-self: center;
+
+    div{
+        padding: 20px;
+        border: 2px var(--gray-500) solid;
+        border-radius: 12px;
+    }
+}
+
