@@ -3,6 +3,11 @@
     font: var(--sub-tl);
 }
 
+.tl-md{
+   font:  var(--tl-md);
+   color: var(--gray-100);
+}
+
 .tl-lg{
     color: var(--gray-100);
     font: var(--tl-lg);

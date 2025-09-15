@@ -1,0 +1,40 @@
+#gallery{
+    padding: 72px 120px 144px 120px;
+    header{
+        text-align: center;
+        h1{
+            padding-bottom: 8px;
+        }
+
+        h2{
+            padding-bottom: 56px;
+        }
+    }
+}
+
+ul{
+    grid-template-areas: 
+    "li li li"
+    "li li li";
+    justify-content: center;
+
+    .figure{
+        
+        width: 306px;
+        height: 156px;
+        border-radius: 8px;
+        
+    }
+
+    li{
+        border-radius: 12px;
+        background-color: var(--gray-400);
+        padding: 12px 12px 17px 12px;
+    
+    }
+
+
+}
+
+
+

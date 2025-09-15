@@ -50,3 +50,8 @@
 body{
     background-color: var(--gray-500);
 }
+
+h3{
+    padding-top: 20px;
+    padding-bottom: 8px;
+}
